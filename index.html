@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المقاتلة Nemesis | العرض الثلاثي الأبعاد</title>
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <div class="content">
+            <h1 id="main-title">CHERNORVAN <span style="color: #00d2ff;">NEMESIS</span></h1>
+            <p>استكشف المقاتلة الأحدث في ترسانة الدفاع الجوي. تم تصميم الهيكل لامتصاص موجات الرادار وتوفير أقصى قدر من المناورة في الارتفاعات العالية.</p>
+            
+            <div class="specs">
+                <div class="spec-item"><span>الطراز</span>Nemesis</div>
+                <div class="spec-item"><span>السرعة</span>ماخ 2.8</div>
+            </div>
+
+            <button class="btn-launch" id="actionBtn">بدء المناورة القتالية</button>
+        </div>
+
+        <div class="viewer-container">
+            <model-viewer 
+                id="planeViewer"
+                src="chernovan_nemesis.glb" 
+                alt="3D Warplane Nemesis" 
+                auto-rotate 
+                camera-controls 
+                shadow-intensity="2" 
+                environment-image="neutral"
+                exposure="1"
+                interaction-prompt="auto">
+            </model-viewer>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
